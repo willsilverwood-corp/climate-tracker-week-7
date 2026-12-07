@@ -34,21 +34,21 @@ export default async function HomePage() {
         <section className="pt-8 pb-5">
           <p className="text-sm font-bold text-accent">{dateLine}</p>
           <h1 className="mt-1 text-3xl font-bold tracking-tight md:text-4xl">Planning a family day out in London</h1>
-          <p className="mt-2 max-w-2xl text-muted">{city.tagline}</p>
+          <p className="mt-2 max-w-2xl text-lg text-muted">{city.tagline}</p>
         </section>
 
         <VerdictCard day={days[0] ?? null} />
 
         <section className="mt-8" aria-labelledby="now">
-          <h2 id="now" className="border-b-2 border-primary pb-1 text-xl font-bold">Right now</h2>
+          <h2 id="now" className="border-b-2 border-primary pb-1 text-2xl font-bold">Right now</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {panels.map((p) => <ConditionPanel key={p.key} panel={p} />)}
           </div>
         </section>
 
         <section className="mt-10" aria-labelledby="todo">
-          <h2 id="todo" className="border-b-2 border-primary pb-1 text-xl font-bold">What to do today</h2>
-          <p className="mt-2 mb-4 text-sm text-muted">
+          <h2 id="todo" className="border-b-2 border-primary pb-1 text-2xl font-bold">What to do today</h2>
+          <p className="mt-2 mb-4 text-muted">
             {matched.length > 0
               ? `${matched.length} action${matched.length === 1 ? "" : "s"} matched to today's conditions, then tips that always apply.`
               : "Nothing unusual today, so here are the tips that always apply. Heat, air and rain actions appear here when they're needed."}
@@ -59,8 +59,8 @@ export default async function HomePage() {
         </section>
 
         <section className="mt-10" aria-labelledby="days">
-          <h2 id="days" className="border-b-2 border-primary pb-1 text-xl font-bold">The next few days</h2>
-          <p className="mt-2 mb-4 text-sm text-muted">Pick your outdoor days. Air is the day&apos;s highest UK index reading; view is the clearest daytime hour.</p>
+          <h2 id="days" className="border-b-2 border-primary pb-1 text-2xl font-bold">The next few days</h2>
+          <p className="mt-2 mb-4 text-muted">Pick your outdoor days. Air is the day&apos;s highest UK index reading; view is the clearest daytime hour.</p>
           <ForecastStrip days={days} timezone={city.timezone} />
         </section>
 

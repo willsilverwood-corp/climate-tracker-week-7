@@ -90,7 +90,7 @@ export default function HowItsChecked() {
               <tbody>
                 {LEVELS.map((l) => (
                   <tr key={l.level} className={`border-b border-line ${LEVEL_TONE[l.level].box}`}>
-                    <td className="py-2 pr-3"><span className={`inline-block px-2 py-0.5 font-bold ${LEVEL_TONE[l.level].chip}`}>{l.name}</span></td>
+                    <td className="py-2 pr-3"><span className={`inline-block px-2 py-0.5 rounded-sm font-bold ${LEVEL_TONE[l.level].chip}`}>{l.name}</span></td>
                     <td className="py-2 pr-3">{l.heat}</td>
                     <td className="py-2 pr-3">{l.air}</td>
                     <td className="py-2 pr-3">{l.view}</td>
@@ -177,7 +177,7 @@ export default function HowItsChecked() {
 function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
   return (
     <section className="mt-10" aria-labelledby={id}>
-      <h2 id={id} className="mb-4 border-b-2 border-primary pb-1 text-xl font-bold">{title}</h2>
+      <h2 id={id} className="mb-4 border-b-2 border-primary pb-1 text-2xl font-bold">{title}</h2>
       {children}
     </section>
   );
@@ -186,7 +186,7 @@ function Section({ id, title, children }: { id: string; title: string; children:
 function Stat({ value, label }: { value: number | string; label: string }) {
   return (
     <div className="border-t-4 border-accent bg-surface p-4">
-      <p className="text-4xl font-bold tracking-tight">{value}</p>
+      <p className="font-heading text-4xl font-bold tracking-tight">{value}</p>
       <p className="mt-1">{label}</p>
     </div>
   );

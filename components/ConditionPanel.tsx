@@ -9,14 +9,14 @@ export function ConditionPanel({ panel }: { panel: Panel }) {
       <div className="flex flex-1 flex-col gap-2 p-4">
         <h3 className="text-sm font-bold uppercase tracking-wide text-muted">{panel.label}</h3>
         <div className="flex items-baseline gap-2">
-          <span className="text-4xl font-bold tracking-tight">{panel.value}</span>
+          <span className="font-heading text-4xl font-bold tracking-tight">{panel.value}</span>
           <span className="text-sm text-muted">{panel.unit}</span>
         </div>
-        <p><span className={`inline-block px-2 py-0.5 text-sm font-semibold ${t.chip}`}>{panel.headline}</span></p>
-        <p className="text-sm">{panel.detail}</p>
-        <div className="mt-auto space-y-1 pt-2 text-xs text-muted">
+        <p><span className={`inline-block rounded-sm px-2 py-0.5 font-semibold ${t.chip}`}>{panel.headline}</span></p>
+        <p>{panel.detail}</p>
+        <div className="mt-auto space-y-1 pt-2 text-muted">
           {panel.note && <p>{panel.note}</p>}
-          {panel.observedAt && <p>Reading from {formatObserved(panel.observedAt)}</p>}
+          {panel.observedAt && <p className="text-sm">Reading from {formatObserved(panel.observedAt)}</p>}
         </div>
       </div>
     </section>

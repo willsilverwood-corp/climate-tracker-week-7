@@ -6,21 +6,21 @@ export function ActionCard({ action, matched }: { action: Action; matched: boole
   return (
     <article className={`flex flex-col border-t-4 bg-paper ${matched ? "border-accent" : "border-line"}`}>
       <div className="flex flex-1 flex-col gap-2 bg-surface p-4">
-        <p className="text-xs font-bold uppercase tracking-wide text-muted">
+        <p className="text-sm font-bold uppercase tracking-wide text-muted">
           {action.category}
           {matched && <span className="ml-2 bg-accent px-1.5 py-0.5 text-white">For today</span>}
         </p>
-        <h3 className="text-lg font-bold leading-snug">{action.title}</h3>
-        <p className="text-sm">{action.summary}</p>
-        <ul className="ml-4 list-disc space-y-1 text-sm">
+        <h3 className="text-xl font-bold leading-snug">{action.title}</h3>
+        <p>{action.summary}</p>
+        <ul className="ml-5 list-disc space-y-1">
           {action.details.map((d) => <li key={d}>{d}</li>)}
         </ul>
         {tags.length > 0 && (
-          <p className="flex flex-wrap gap-1 pt-1 text-xs">
-            {tags.map((t) => <span key={t} className="border border-line bg-paper px-1.5 py-0.5">{CONDITION_LABELS[t]}</span>)}
+          <p className="flex flex-wrap gap-1 pt-1 text-sm">
+            {tags.map((t) => <span key={t} className="rounded-sm border border-line bg-paper px-1.5 py-0.5">{CONDITION_LABELS[t]}</span>)}
           </p>
         )}
-        <div className="mt-auto space-y-1 pt-3 text-xs text-muted">
+        <div className="mt-auto space-y-1 pt-3 text-muted">
           <p>
             Source:{" "}
             {action.sources.map((s, i) => (
@@ -30,7 +30,7 @@ export function ActionCard({ action, matched }: { action: Action; matched: boole
               </span>
             ))}
           </p>
-          <p>Last checked {formatDate(action.verification.lastChecked)}</p>
+          <p className="text-sm">Last checked {formatDate(action.verification.lastChecked)}</p>
         </div>
       </div>
     </article>

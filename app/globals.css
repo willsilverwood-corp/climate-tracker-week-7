@@ -25,7 +25,19 @@
   --color-level-unknown-tint: #f2f2f2;
 }
 
+/* Fonts: Inter for headings and readings, Source Sans 3 for body text. */
+@theme inline {
+  --font-heading: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  --font-body: var(--font-source-sans), "Helvetica Neue", Arial, sans-serif;
+}
+
 body {
   background: var(--color-paper);
   color: var(--color-ink);
+  font-size: 16px; /* body text never below 16px */
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
 }
