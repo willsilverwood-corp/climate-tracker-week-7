@@ -1,0 +1,359 @@
+[
+  {
+    "id": "london-heat-01",
+    "city": "London",
+    "category": "Heat",
+    "title": "Find a cool space to rest on a hot day",
+    "summary": "The Mayor of London's Cool spaces map lists indoor places to shelter from the sun, cool down and rest on hot days, plus shaded outdoor spots with seating, drinking water and toilets.",
+    "details": [
+      "The Cool spaces map is live from 1 June to 30 September each year",
+      "Outdoor spaces on the map have shade, drinking water and toilets but may still be very hot",
+      "Cool spaces are not a substitute for medical care if someone is unwell from overheating",
+      "Some areas of London have fewer spaces, because the map relies on organisations signing up"
+    ],
+    "when": ["heat-high", "heat-extreme"],
+    "sources": [
+      { "title": "London City Hall: Cool spaces", "url": "https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/climate-change/climate-adaptation/cool-spaces" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-heat-02",
+    "city": "London",
+    "category": "Heat",
+    "title": "Keep young children out of the midday heat",
+    "summary": "The NHS lists babies and children aged 5 and under among the people most at risk in a heatwave, and gives simple steps to keep cool.",
+    "details": [
+      "If you have to go outside, stay in the shade, especially between 11am and 3pm",
+      "Wear sunscreen, a hat and light clothes, and avoid activity that makes you hotter",
+      "Have cold food and regular cold drinks; avoid caffeine and hot drinks",
+      "Put cool water on skin or clothes to cool down"
+    ],
+    "when": ["heat-high", "heat-extreme"],
+    "sources": [
+      { "title": "NHS: Heatwave: how to cope in hot weather", "url": "https://www.nhs.uk/live-well/seasonal-health/heatwave-how-to-cope-in-hot-weather/" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-heat-03",
+    "city": "London",
+    "category": "Heat",
+    "title": "Know the signs of heat exhaustion and heatstroke",
+    "summary": "The NHS explains how to spot heat exhaustion, which shows the same way in adults and children, and when it has become heatstroke, a medical emergency.",
+    "details": [
+      "Signs of heat exhaustion include tiredness, dizziness, headache, feeling sick, heavy sweating, cramps and being very thirsty",
+      "Move them to a cool place, remove unnecessary clothing, give plenty of water, and cool their skin",
+      "Heat exhaustion does not usually need emergency help if they cool down within 30 minutes",
+      "Heatstroke is a medical emergency: get immediate medical help"
+    ],
+    "when": ["heat-high", "heat-extreme"],
+    "sources": [
+      { "title": "NHS: Heat exhaustion and heatstroke", "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-heat-04",
+    "city": "London",
+    "category": "Heat",
+    "title": "Refill water bottles for free",
+    "summary": "London has more than 100 public drinking fountains installed by the Mayor and Thames Water, and thousands of cafes and businesses that refill bottles through the free Refill app.",
+    "details": [
+      "City Hall's Drinking fountains page lists the fountain locations",
+      "The free Refill app shows places across London to refill a water bottle on the go",
+      "City Hall says London has more than 4,000 places to refill"
+    ],
+    "when": ["any", "heat-high"],
+    "sources": [
+      { "title": "London City Hall: Drinking fountains for London", "url": "https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/waste-and-recycling/single-use-plastic-bottles/drinking-fountains-london" },
+      { "title": "London City Hall: Cool spaces (Refill London section)", "url": "https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/climate-change/climate-adaptation/cool-spaces" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-heat-05",
+    "city": "London",
+    "category": "Heat",
+    "title": "Check for an official heat-health alert",
+    "summary": "The UK Health Security Agency and the Met Office issue yellow, amber and red heat-health alerts when hot weather is likely to affect people's health.",
+    "details": [
+      "The core heat alert season runs from 1 June to 30 September",
+      "An extra alert can be issued if hot weather comes outside that season",
+      "Alerts are shown on the UKHSA data dashboard"
+    ],
+    "when": ["heat-high", "heat-extreme"],
+    "sources": [
+      { "title": "UKHSA data dashboard: Weather health alerts", "url": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts" },
+      { "title": "GOV.UK: Heat-Health Alerting system", "url": "https://www.gov.uk/guidance/heat-health-alerting-system" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-heat-06",
+    "city": "London",
+    "category": "Heat",
+    "title": "Protect children's skin from the sun",
+    "summary": "You can burn in the UK even when it's cloudy. The NHS advises extra care with children and keeping babies out of direct sunlight.",
+    "details": [
+      "Spend time in the shade between 11am and 3pm from March to October",
+      "If the UV index is 3 or higher, consider protecting your skin",
+      "Keep babies under 6 months out of direct sunlight",
+      "Use sunscreen of at least SPF 30 with at least 4-star UVA protection, and reapply often"
+    ],
+    "when": ["any", "heat-high"],
+    "sources": [
+      { "title": "NHS: Sunscreen and sun safety", "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-air-01",
+    "city": "London",
+    "category": "Air quality",
+    "title": "Check the London air pollution forecast",
+    "summary": "airTEXT is a free service giving 3-day forecasts of air pollution, pollen, UV and temperature across Greater London, with alerts by email, text or voicemail.",
+    "details": [
+      "Forecasts use the UK's 1 to 10 air pollution index",
+      "Alerts are free by email, text message or voicemail",
+      "Run by Cambridge Environmental Research Consultants with London councils, the Greater London Authority, UKHSA and the Environment Agency"
+    ],
+    "when": ["any", "air-moderate"],
+    "sources": [
+      { "title": "airTEXT: Forecast", "url": "https://airtext.info/forecast" },
+      { "title": "airTEXT: About", "url": "https://airtext.info/about" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-air-02",
+    "city": "London",
+    "category": "Air quality",
+    "title": "Check air quality where you're staying",
+    "summary": "The UK government's Check air quality service shows air quality for a local area and lets you sign up for air pollution alerts.",
+    "details": [
+      "Search by area to see local air quality and get alerts",
+      "Phone line: 03459 33 55 77, Monday to Friday, 8:30am to 5pm",
+      "Defra's pollution forecast map gives a local forecast for up to 5 days ahead",
+      "Defra's freephone air pollution bulletin: 0800 556677"
+    ],
+    "when": ["any", "air-moderate"],
+    "sources": [
+      { "title": "GOV.UK: Check air quality", "url": "https://check-air-quality.service.gov.uk/" },
+      { "title": "Defra UK-AIR: Pollution forecast", "url": "https://uk-air.defra.gov.uk/forecasting/" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-air-03",
+    "city": "London",
+    "category": "Air quality",
+    "title": "Moderate air pollution: what families should do",
+    "summary": "Official UK advice for moderate air pollution (index 4 to 6): most people can carry on as usual, but children with lung or heart conditions may need to take it easier.",
+    "details": [
+      "For most people, short-term exposure to moderate pollution is not an issue: continue your usual outdoor activities",
+      "If you have symptoms, try to reduce your exposure",
+      "Children with lung or heart conditions should try to adapt physically demanding activities outdoors",
+      "Follow an asthma action plan if your child has one"
+    ],
+    "when": ["air-moderate"],
+    "sources": [
+      { "title": "GOV.UK: Health advice for the Daily Air Quality Index (DAQI)", "url": "https://www.gov.uk/government/publications/health-effects-of-air-pollution/health-advice-for-the-daily-air-quality-index-daqi" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-air-04",
+    "city": "London",
+    "category": "Air quality",
+    "title": "High air pollution: cut down time in the dirty air",
+    "summary": "Official UK advice for high and very high air pollution (index 7 to 10) is for everyone to reduce exposure, especially anyone with symptoms.",
+    "details": [
+      "Try to reduce your exposure to air pollution, especially if you have symptoms",
+      "Children with lung or heart conditions should adapt physically demanding activities outdoors",
+      "Speak to a doctor or nurse if symptoms are new, get worse, or don't improve after a week",
+      "Other triggers such as high pollen can add to symptoms"
+    ],
+    "when": ["air-high"],
+    "sources": [
+      { "title": "GOV.UK: Health advice for the Daily Air Quality Index (DAQI)", "url": "https://www.gov.uk/government/publications/health-effects-of-air-pollution/health-advice-for-the-daily-air-quality-index-daqi" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-air-05",
+    "city": "London",
+    "category": "Air quality",
+    "title": "Children with asthma: know the triggers and what to do in an attack",
+    "summary": "The NHS lists high levels of air pollution as one trigger for asthma symptoms, which usually start in childhood, and explains what to do in an attack.",
+    "details": [
+      "Triggers include exercise, high air pollution, cold air, and allergens such as pollen",
+      "Signs include wheezing, coughing, shortness of breath and a tight chest",
+      "In an attack, sit up straight, try to stay calm, and follow the NHS steps for using the inhaler",
+      "An asthma attack can be life-threatening"
+    ],
+    "when": ["air-moderate", "air-high"],
+    "sources": [
+      { "title": "NHS: Asthma", "url": "https://www.nhs.uk/conditions/asthma/" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-rain-01",
+    "city": "London",
+    "category": "Rain and flooding",
+    "title": "Check Met Office weather warnings before you plan the day",
+    "summary": "The Met Office issues yellow, amber and red warnings for severe weather such as heavy rain, wind and extreme heat, and explains what each colour means.",
+    "details": [
+      "Yellow: read the warning to see what weather it covers",
+      "Amber: increased chance of impacts that could disrupt plans, such as travel delays and closures",
+      "Red: dangerous weather; take action now to stay safe",
+      "Warnings are shown for each of the next seven days"
+    ],
+    "when": ["rain-heavy", "flood-risk", "heat-extreme"],
+    "sources": [
+      { "title": "Met Office: UK weather warnings", "url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-flood-01",
+    "city": "London",
+    "category": "Rain and flooding",
+    "title": "Check for flood warnings in London",
+    "summary": "The Environment Agency's Check for flooding service shows current flood alerts and warnings, and a flood forecast for the next 5 days.",
+    "details": [
+      "Search by town, city or postcode in England",
+      "Shows river, sea, groundwater and rainfall levels from measuring stations",
+      "Floodline: 0345 988 1188, open 24 hours a day, 7 days a week",
+      "For surface water ('flash') flooding, the local council is the contact"
+    ],
+    "when": ["rain-heavy", "flood-risk"],
+    "sources": [
+      { "title": "GOV.UK: Check for flooding in England", "url": "https://check-for-flooding.service.gov.uk/" },
+      { "title": "GOV.UK: Check for flooding", "url": "https://www.gov.uk/check-flooding" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-flood-02",
+    "city": "London",
+    "category": "Rain and flooding",
+    "title": "Stay safe if there's a flood warning",
+    "summary": "UK government advice on what to do when a flood warning or severe flood warning is issued for your area.",
+    "details": [
+      "A flood warning means flooding is expected: move family to safety, such as upstairs or higher ground",
+      "Do not walk, cycle or drive through flood water",
+      "A severe flood warning means danger to life: call 999 if anyone is in immediate danger",
+      "Follow advice from the local council or emergency services"
+    ],
+    "when": ["flood-risk"],
+    "sources": [
+      { "title": "GOV.UK: What to do before or during a flood", "url": "https://www.gov.uk/help-during-flood" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-travel-01",
+    "city": "London",
+    "category": "Getting around",
+    "title": "Check Tube and rail status before setting out",
+    "summary": "Transport for London's live status page shows delays and closures on the Tube, Overground, Elizabeth line, DLR and trams, with buses, river buses and the cable car on linked tabs.",
+    "details": [
+      "Shows live delays line by line, with suggested alternative routes",
+      "A 'week ahead' view lists planned closures for each day",
+      "Check before a day trip, especially in heavy rain or very hot weather"
+    ],
+    "when": ["any", "rain-heavy", "heat-high"],
+    "sources": [
+      { "title": "Transport for London: Tube, Overground, Elizabeth line, DLR & Tram status updates", "url": "https://tfl.gov.uk/tube-dlr-overground/status/" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-parks-01",
+    "city": "London",
+    "category": "Parks and outdoor spaces",
+    "title": "Check Royal Parks closures in severe weather",
+    "summary": "The Royal Parks keep a severe weather page listing closed areas and services across their parks, with safety advice for visitors.",
+    "details": [
+      "Strong winds can bring down branches or whole trees without warning: take care near trees",
+      "Parks, paths or gates may close temporarily, and events can be cancelled at short notice",
+      "The page lists closures park by park and is updated as conditions change",
+      "Check the forecast and this page before travelling"
+    ],
+    "when": ["rain-heavy", "heat-extreme"],
+    "sources": [
+      { "title": "The Royal Parks: Severe weather in the parks", "url": "https://www.royalparks.org.uk/severe-weather" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-parks-02",
+    "city": "London",
+    "category": "Parks and outdoor spaces",
+    "title": "Check opening times for the Primrose Hill view",
+    "summary": "Primrose Hill, part of The Regent's Park, is famous for its view over London. The Royal Parks list its gate times on the park page.",
+    "details": [
+      "Primrose Hill is closed 10pm to 6am during British Summer Time",
+      "The park page lists current pedestrian and vehicle gate times",
+      "Pick a clear day for the view: see the site's view check"
+    ],
+    "when": ["any"],
+    "sources": [
+      { "title": "The Royal Parks: The Regent's Park & Primrose Hill", "url": "https://www.royalparks.org.uk/visit/parks/regents-park-primrose-hill" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-indoor-01",
+    "city": "London",
+    "category": "Indoor options on bad days",
+    "title": "Natural History Museum: free galleries",
+    "summary": "The Natural History Museum's galleries are free to explore, which makes it a good indoor day out for families in South Kensington.",
+    "details": [
+      "Open daily 10:00 to 17:50 (last entry 17:30); closed 24 to 26 December",
+      "Free to enter; book a free entry ticket to guarantee entry",
+      "It can get busy at weekends and in school holidays, with queues to enter"
+    ],
+    "when": ["rain-heavy", "heat-high", "air-high"],
+    "sources": [
+      { "title": "Natural History Museum: Visit", "url": "https://www.nhm.ac.uk/visit.html" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-indoor-02",
+    "city": "London",
+    "category": "Indoor options on bad days",
+    "title": "Science Museum: free with a pre-booked ticket",
+    "summary": "The Science Museum in South Kensington is free, but you need to book a free ticket before you go.",
+    "details": [
+      "Open daily 10:00 to 18:00 (last entry 17:15); closed 24 to 26 December",
+      "Pre-book a free ticket online",
+      "Some galleries close early on set dates: check the closures list before visiting"
+    ],
+    "when": ["rain-heavy", "heat-high", "air-high"],
+    "sources": [
+      { "title": "Science Museum: Visit", "url": "https://www.sciencemuseum.org.uk/visit" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  },
+  {
+    "id": "london-indoor-03",
+    "city": "London",
+    "category": "Indoor options on bad days",
+    "title": "National Maritime Museum, Greenwich: free entry",
+    "summary": "The National Maritime Museum in Greenwich is free and you don't need to book, with family-friendly galleries and a sea-themed playground.",
+    "details": [
+      "Free entry with no need to book; free tickets can be booked to guarantee entry",
+      "Has The Cove, a sea-themed playground",
+      "Check the museum page for opening times before you go"
+    ],
+    "when": ["rain-heavy", "heat-high", "air-high"],
+    "sources": [
+      { "title": "Royal Museums Greenwich: National Maritime Museum", "url": "https://www.rmg.co.uk/national-maritime-museum" }
+    ],
+    "verification": { "status": "verified", "lastChecked": "2026-12-07", "method": "schema+spot+freshness" }
+  }
+]

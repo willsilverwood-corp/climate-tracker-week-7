@@ -1,0 +1,103 @@
+[
+  {
+    "id": "london-travel-02",
+    "city": "London",
+    "category": "Getting around",
+    "title": "Children under 11 travel free on London transport",
+    "summary": "Transport for London offers free travel for younger children, with conditions that vary by type of transport.",
+    "details": [
+      "Conditions not confirmed from an official page; see flag reason"
+    ],
+    "when": ["any"],
+    "sources": [
+      { "title": "Transport for London: Visitors to London", "url": "https://tfl.gov.uk/how-to-pay/visitors-to-london" },
+      { "title": "Transport for London: Visitor Oyster card", "url": "https://visitorshop.tfl.gov.uk/en/london-visitor-oyster-card" }
+    ],
+    "verification": {
+      "status": "flagged",
+      "lastChecked": "2026-12-07",
+      "method": "schema+spot+freshness",
+      "flag_reason": "Spot check failed: the TfL Visitors page loaded without any children's fare details, the Visitor Oyster page refused the request, and older TfL children's fare URLs return 404, so the age limits and conditions could not be confirmed."
+    }
+  },
+  {
+    "id": "london-indoor-04",
+    "city": "London",
+    "category": "Indoor options on bad days",
+    "title": "British Museum: free entry",
+    "summary": "A large free museum in Bloomsbury, often suggested for rainy days.",
+    "details": [
+      "Opening times and entry terms not confirmed; see flag reason"
+    ],
+    "when": ["rain-heavy", "heat-high", "air-high"],
+    "sources": [
+      { "title": "British Museum: Visit", "url": "https://www.britishmuseum.org/visit" }
+    ],
+    "verification": {
+      "status": "flagged",
+      "lastChecked": "2026-12-07",
+      "method": "schema+spot+freshness",
+      "flag_reason": "Spot check failed: the official visit page blocked automated access (HTTP 403), so free entry and opening times could not be checked."
+    }
+  },
+  {
+    "id": "london-indoor-05",
+    "city": "London",
+    "category": "Indoor options on bad days",
+    "title": "Visit London list of free museums",
+    "summary": "London's official visitor guide lists free museums and galleries.",
+    "details": [
+      "Content not confirmed; see flag reason"
+    ],
+    "when": ["rain-heavy", "heat-high", "air-high"],
+    "sources": [
+      { "title": "Visit London: Free museums", "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/free-museums" }
+    ],
+    "verification": {
+      "status": "flagged",
+      "lastChecked": "2026-12-07",
+      "method": "schema+spot+freshness",
+      "flag_reason": "Spot check failed: the page blocked automated access (HTTP 403), so its list could not be read."
+    }
+  },
+  {
+    "id": "london-parks-03",
+    "city": "London",
+    "category": "Parks and outdoor spaces",
+    "title": "Royal Parks park closures page",
+    "summary": "A Royal Parks page for current park closures.",
+    "details": [
+      "Content out of date; see flag reason"
+    ],
+    "when": ["heat-extreme"],
+    "sources": [
+      { "title": "The Royal Parks: Park closures", "url": "https://www.royalparks.org.uk/park-closures" }
+    ],
+    "verification": {
+      "status": "flagged",
+      "lastChecked": "2026-12-07",
+      "method": "schema+spot+freshness",
+      "flag_reason": "Freshness check failed: on 7 December the page still showed a 23 June update about a red extreme heat warning, so it is not a reliable live source; the Severe weather page (london-parks-01) is used instead."
+    }
+  },
+  {
+    "id": "london-air-06",
+    "city": "London",
+    "category": "Air quality",
+    "title": "Mayor of London air quality alerts page",
+    "summary": "A City Hall page about air pollution alerts in London.",
+    "details": [
+      "Page not found; see flag reason"
+    ],
+    "when": ["air-high"],
+    "sources": [
+      { "title": "London City Hall: Air quality alerts", "url": "https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/pollution-and-air-quality/air-quality-alerts" }
+    ],
+    "verification": {
+      "status": "flagged",
+      "lastChecked": "2026-12-07",
+      "method": "schema+spot+freshness",
+      "flag_reason": "Spot check failed: the URL returns 404 (page not found); airTEXT and GOV.UK Check air quality cover alerts instead."
+    }
+  }
+]

@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Colour tokens, named by their job. The full design system (usage notes,
+   contrast ratios, fonts) is in DESIGN.md. Add new colours here, not as hex
+   values in components. */
+@theme {
+  --color-paper: #ffffff;
+  --color-ink: #141414;
+  --color-muted: #545658;
+  --color-primary: #000000;
+  --color-accent: #0f5ea8;
+  --color-line: #dcdcdc;
+  --color-surface: #f2f2f2;
+
+  /* Levels (Met Office idea of warning colours). Status only, never decoration. */
+  --color-level-good: #1d7a3a;
+  --color-level-good-tint: #e8f4ec;
+  --color-level-moderate: #f6c90e;
+  --color-level-moderate-tint: #fdf7d9;
+  --color-level-high: #e5780b;
+  --color-level-high-tint: #fdeedd;
+  --color-level-extreme: #c8102e;
+  --color-level-extreme-tint: #fbe3e7;
+  --color-level-unknown: #6b6e70;
+  --color-level-unknown-tint: #f2f2f2;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
