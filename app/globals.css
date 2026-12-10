@@ -2,37 +2,45 @@
 
 /* Colour tokens, named by their job. The full design system (usage notes,
    contrast ratios, fonts) is in DESIGN.md. Add new colours here, not as hex
-   values in components. */
+   values in components. Dark, eerie "city under smog" palette. */
 @theme {
-  --color-paper: #ffffff;
-  --color-ink: #141414;
-  --color-muted: #545658;
-  --color-primary: #000000;
-  --color-accent: #0f5ea8;
-  --color-line: #dcdcdc;
-  --color-surface: #f2f2f2;
+  --color-paper: #0b0e0c;   /* page background: near-black with a green cast */
+  --color-surface: #141a16; /* cards and boxes */
+  --color-void: #000000;    /* top bar */
+  --color-ink: #d9e2cf;     /* main text: pale, sickly grey-green */
+  --color-muted: #97a392;   /* secondary text */
+  --color-primary: #a7b39f; /* rules and structural lines */
+  --color-accent: #b8f03a;  /* toxic acid green: links, "For today", active page */
+  --color-line: #2b352e;    /* dividers */
 
-  /* Levels (Met Office idea of warning colours). Status only, never decoration. */
-  --color-level-good: #1d7a3a;
-  --color-level-good-tint: #e8f4ec;
-  --color-level-moderate: #f6c90e;
-  --color-level-moderate-tint: #fdf7d9;
-  --color-level-high: #e5780b;
-  --color-level-high-tint: #fdeedd;
-  --color-level-extreme: #c8102e;
-  --color-level-extreme-tint: #fbe3e7;
-  --color-level-unknown: #6b6e70;
-  --color-level-unknown-tint: #f2f2f2;
+  /* Levels (Met Office idea of warning colours). Status only, never decoration.
+     Each chip uses paper (dark) text. Tints are dark boxes behind panels. */
+  --color-level-good: #4fbfa6;
+  --color-level-good-tint: #0d2420;
+  --color-level-moderate: #e2c43b;
+  --color-level-moderate-tint: #221e0a;
+  --color-level-high: #ee7a2c;
+  --color-level-high-tint: #2a170a;
+  --color-level-extreme: #ff4655;
+  --color-level-extreme-tint: #2d0c11;
+  --color-level-unknown: #8b958d;
+  --color-level-unknown-tint: #171c19;
 }
 
-/* Fonts: Inter for headings and readings, Source Sans 3 for body text. */
+/* Fonts: Oswald for headings and readings, Source Sans 3 for body text,
+   IBM Plex Mono for small labels (like an instrument readout). */
 @theme inline {
-  --font-heading: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  --font-heading: var(--font-oswald), "Arial Narrow", Arial, sans-serif;
   --font-body: var(--font-source-sans), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
 }
 
 body {
-  background: var(--color-paper);
+  background:
+    radial-gradient(ellipse at 50% -10%, #1c2a1f 0%, transparent 60%),
+    radial-gradient(ellipse at 50% 120%, #000 0%, transparent 60%),
+    var(--color-paper);
+  background-attachment: fixed;
   color: var(--color-ink);
   font-size: 16px; /* body text never below 16px */
   line-height: 1.5;
@@ -40,4 +48,119 @@ body {
 
 h1, h2, h3, h4 {
   font-family: var(--font-heading);
+  letter-spacing: 0.01em;
+}
+
+/* Fog and film grain over the whole page. Faint, and never catches clicks. */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: -20%;
+  pointer-events: none;
+  z-index: 50;
+}
+body::before {
+  background:
+    radial-gradient(ellipse 40% 25% at 20% 30%, rgb(184 240 58 / 0.05), transparent 70%),
+    radial-gradient(ellipse 50% 30% at 80% 70%, rgb(217 226 207 / 0.05), transparent 70%);
+  animation: fog-drift 40s ease-in-out infinite alternate;
+}
+body::after {
+  inset: 0;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: flicker 7s steps(1) infinite;
+}
+
+@keyframes fog-drift {
+  from { transform: translate(-4%, -2%) scale(1); }
+  to   { transform: translate(4%, 3%) scale(1.1); }
+}
+@keyframes flicker {
+  0%, 100% { opacity: 0.07; }
+  92%      { opacity: 0.12; }
+  94%      { opacity: 0.04; }
+  96%      { opacity: 0.1; }
+}
+
+/* Warped perspective. The frame bends; the words people need to read stay flat. */
+
+/* Big heading that recedes into the distance, like looking down a long street. */
+@utility warp-recede {
+  display: inline-block;
+  transform-origin: 50% 100%;
+  transform: perspective(360px) rotateX(30deg);
+  text-shadow: 0 0 18px rgb(184 240 58 / 0.25);
+}
+
+/* Vanishing-point floor of grid lines behind the page heading. */
+@utility warp-floor {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    left: -30%;
+    right: -30%;
+    bottom: -10px;
+    height: 220px;
+    z-index: -1;
+    background:
+      repeating-linear-gradient(90deg, rgb(184 240 58 / 0.22) 0 1px, transparent 1px 60px),
+      repeating-linear-gradient(0deg, rgb(184 240 58 / 0.22) 0 1px, transparent 1px 40px);
+    transform: perspective(300px) rotateX(62deg);
+    transform-origin: 50% 100%;
+    mask-image: linear-gradient(to top, black, transparent);
+  }
+}
+
+/* Skewed black slab behind the top bar. The links on it stay straight. */
+@utility warp-bar {
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 -10px 0;
+    z-index: -1;
+    background: var(--color-void);
+    border-bottom: 2px solid var(--color-accent);
+    transform: skewY(-1.2deg);
+    transform-origin: 0 0;
+  }
+}
+
+/* A tilted shadow slab behind a card, as if the card is seen at an odd angle.
+   The card itself, and its text, stay flat. Alternate cards lean the other way. */
+@utility warp-slab {
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 10px -10px -12px 10px;
+    z-index: -1;
+    background: var(--color-void);
+    border: 1px solid rgb(167 179 159 / 0.35);
+    transform: perspective(900px) rotateY(-7deg) skewY(1deg);
+  }
+  &:nth-child(even)::before {
+    inset: 10px 10px -12px -10px;
+    transform: perspective(900px) rotateY(7deg) skewY(-1deg);
+  }
+}
+
+/* A faint glow on the verdict title, in its own colour. */
+@utility glow {
+  text-shadow: 0 0 22px color-mix(in srgb, currentColor 35%, transparent);
+}
+
+/* Anyone whose device asks for less motion gets no drift, no flicker and a
+   flatter page. */
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  body::after {
+    animation: none;
+  }
+  .warp-recede {
+    transform: none;
+  }
 }

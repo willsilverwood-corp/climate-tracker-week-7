@@ -40,9 +40,9 @@ export default function HowItsChecked() {
     <>
       <SiteHeader current="checked" />
       <main className="mx-auto max-w-5xl px-4 pb-20 text-base">
-        <section className="pt-8 pb-6">
-          <h1 className="text-3xl font-bold tracking-tight md:text-4xl">How it&apos;s checked</h1>
-          <p className="mt-2 max-w-2xl text-lg text-muted">
+        <section className="warp-floor pt-10 pb-8 text-center">
+          <h1 className="warp-recede text-4xl font-bold uppercase md:text-6xl">How it&apos;s checked</h1>
+          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted">
             Where the live readings come from, how the outdoor or indoor call is made, and how every family action was checked before it went on the site.
           </p>
         </section>
@@ -56,8 +56,8 @@ export default function HowItsChecked() {
         <Section id="checks" title="The three checks">
           <ol className="grid gap-4 md:grid-cols-3">
             {CHECKS.map((c, i) => (
-              <li key={c.name} className="border-t-4 border-primary bg-surface p-4">
-                <p className="text-sm font-bold uppercase tracking-wide text-muted">Check {i + 1}</p>
+              <li key={c.name} className="warp-slab border-t-4 border-primary bg-surface p-4">
+                <p className="font-mono text-sm font-bold uppercase tracking-wide text-muted">Check {i + 1}</p>
                 <h3 className="mt-1 text-lg font-bold">{c.name}</h3>
                 <p className="mt-2">{c.text}</p>
               </li>
@@ -151,8 +151,8 @@ export default function HowItsChecked() {
           <p className="mb-4">These are kept for the record and never shown as advice.</p>
           <ul className="space-y-4">
             {flagged.map((a) => (
-              <li key={a.id} className="border-t-4 border-level-unknown bg-surface p-4">
-                <p className="text-sm font-bold uppercase tracking-wide text-muted">{a.category}</p>
+              <li key={a.id} className="warp-slab border-t-4 border-level-unknown bg-surface p-4">
+                <p className="font-mono text-sm font-bold uppercase tracking-wide text-muted">{a.category}</p>
                 <h3 className="mt-1 text-lg font-bold">{a.title}</h3>
                 <p className="mt-2"><strong>Why it failed:</strong> {a.verification.flag_reason}</p>
                 <p className="mt-2 text-muted">
@@ -185,7 +185,7 @@ function Section({ id, title, children }: { id: string; title: string; children:
 
 function Stat({ value, label }: { value: number | string; label: string }) {
   return (
-    <div className="border-t-4 border-accent bg-surface p-4">
+    <div className="warp-slab border-t-4 border-accent bg-surface p-4">
       <p className="font-heading text-4xl font-bold tracking-tight">{value}</p>
       <p className="mt-1">{label}</p>
     </div>

@@ -4,12 +4,12 @@ import { LEVEL_TONE } from "@/lib/tone";
 export function ConditionPanel({ panel }: { panel: Panel }) {
   const t = LEVEL_TONE[panel.level];
   return (
-    <section className={`flex flex-col ${t.box}`}>
+    <section className={`warp-slab flex flex-col ${t.box}`}>
       <div className={`h-1.5 ${t.bar}`} />
       <div className="flex flex-1 flex-col gap-2 p-4">
-        <h3 className="text-sm font-bold uppercase tracking-wide text-muted">{panel.label}</h3>
+        <h3 className="font-mono text-sm font-bold uppercase tracking-wide text-muted">{panel.label}</h3>
         <div className="flex items-baseline gap-2">
-          <span className="font-heading text-4xl font-bold tracking-tight">{panel.value}</span>
+          <span className="font-heading text-5xl font-semibold">{panel.value}</span>
           <span className="text-sm text-muted">{panel.unit}</span>
         </div>
         <p><span className={`inline-block rounded-sm px-2 py-0.5 font-semibold ${t.chip}`}>{panel.headline}</span></p>

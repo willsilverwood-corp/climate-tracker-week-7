@@ -4,11 +4,11 @@ import { CONDITION_LABELS } from "@/lib/conditions";
 export function ActionCard({ action, matched }: { action: Action; matched: boolean }) {
   const tags = action.when.filter((w) => w !== "any");
   return (
-    <article className={`flex flex-col border-t-4 bg-paper ${matched ? "border-accent" : "border-line"}`}>
+    <article className={`warp-slab flex flex-col border-t-4 ${matched ? "border-accent" : "border-line"}`}>
       <div className="flex flex-1 flex-col gap-2 bg-surface p-4">
-        <p className="text-sm font-bold uppercase tracking-wide text-muted">
+        <p className="font-mono text-sm font-bold uppercase tracking-wide text-muted">
           {action.category}
-          {matched && <span className="ml-2 bg-accent px-1.5 py-0.5 text-white">For today</span>}
+          {matched && <span className="ml-2 bg-accent px-1.5 py-0.5 text-paper">For today</span>}
         </p>
         <h3 className="text-xl font-bold leading-snug">{action.title}</h3>
         <p>{action.summary}</p>

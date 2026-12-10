@@ -27,14 +27,14 @@ Reference (study material only): https://github.com/Terra-do/terra-studio-templa
 - "All actions" page, place suggestions, best time of day, best viewpoint day and home-city comparison are "Later". Don't build them unless asked.
 
 ## Design brief (keep for the whole build)
-The design system is in `DESIGN.md` (colours named by job, usage notes, contrast ratios, fonts: Inter for headings, Source Sans 3 for body, body text 16px or larger). Online copy: https://claude.ai/artifact/TcHr8z8F3X2CmSKzm4CtWf. Follow it for every visual change.
+The design system is in `DESIGN.md` (colours named by job, usage notes, contrast ratios, fonts: Oswald for headings, Source Sans 3 for body, IBM Plex Mono for labels, body text 16px or larger, and the warp utilities). Online copy: https://claude.ai/artifact/TcHr8z8F3X2CmSKzm4CtWf. Follow it for every visual change.
 
-Borrow the look and feel of bbc.co.uk, without the BBC name, logo or branding:
-- Black top bar with simple white navigation links.
-- Card grid: content in clean rectangular blocks with a bold headline.
-- Bold, plain sans-serif headings and short text. Use a free font close to the BBC's (the BBC's own font is proprietary).
-- Mostly white and grey, with one accent colour.
-- BBC Weather-style forecast strip for the next few days: a row of days with icon, temperature and rain chance.
+Look and feel: scary and dystopian (changed from the earlier BBC look on 2026-12-10, at the owner's request). London at night under smog, seen from a slightly wrong angle:
+- Near-black page, pale grey-green text, one toxic acid-green accent, fog and film grain over everything.
+- Warped perspective on the frame only: a receding page heading over a vanishing-point grid, a skewed top bar, tilted slabs behind cards.
+- The frame bends, the content doesn't: readings, the verdict, advice, sources and chips always stay flat and easy to read. Families still need to read "Indoor day" at a glance.
+- Respect `prefers-reduced-motion`: no drift, no flicker, flat heading.
+- Card grid and a forecast strip for the next few days (a row of days with icon, temperature and rain chance).
 Also borrow:
 - Met Office: explain warning levels with colours and what each level means.
 - Visit London: how things to do are presented to visitors.

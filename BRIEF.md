@@ -50,7 +50,7 @@ This week the site won't:
 
 ## References
 
-- **bbc.co.uk:** the black top bar with white navigation links, a grid of clean cards with bold headlines, bold plain sans-serif headings (a free font close to the BBC's), mostly white and grey with one accent colour, and the BBC Weather forecast strip (a row of days with icon, temperature and rain chance) for the multi-day outlook. Look and feel only: no BBC name, logo or branding.
+- **Look and feel (changed 2026-12-10):** a scary, dystopian feel: eerie colours (near-black, sickly grey-green, toxic acid green) and a warped sense of perspective on the page's frame, while readings, the verdict and advice stay flat and easy to read. The earlier BBC-style look was dropped; the forecast strip (a row of days with icon, temperature and rain chance) is kept.
 - **Met Office (metoffice.gov.uk):** how it explains weather warnings, with colour levels and what each level means.
 - **Visit London (visitlondon.com):** how it presents things to do for visitors.
 

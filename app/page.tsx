@@ -31,10 +31,10 @@ export default async function HomePage() {
     <>
       <SiteHeader current="home" />
       <main className="mx-auto max-w-5xl px-4 pb-20">
-        <section className="pt-8 pb-5">
-          <p className="text-sm font-bold text-accent">{dateLine}</p>
-          <h1 className="mt-1 text-3xl font-bold tracking-tight md:text-4xl">Planning a family day out in London</h1>
-          <p className="mt-2 max-w-2xl text-lg text-muted">{city.tagline}</p>
+        <section className="warp-floor pt-10 pb-8 text-center">
+          <p className="font-mono text-sm font-bold uppercase tracking-widest text-accent">{dateLine}</p>
+          <h1 className="warp-recede mt-2 text-4xl font-bold uppercase md:text-6xl">Planning a family day out in London</h1>
+          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted">{city.tagline}</p>
         </section>
 
         <VerdictCard day={days[0] ?? null} />

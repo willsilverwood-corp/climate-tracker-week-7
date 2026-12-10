@@ -6,11 +6,11 @@ export function VerdictCard({ day }: { day: DayOutlook | null }) {
   const t = LEVEL_TONE[VERDICT_LEVEL[kind]];
   const text = VERDICT_TEXT[kind];
   return (
-    <section className={`${t.box}`} aria-label="Today's verdict">
+    <section className={`warp-slab ${t.box}`} aria-label="Today's verdict">
       <div className={`h-2 ${t.bar}`} />
       <div className="p-5 md:p-6">
-        <p className="text-sm font-bold uppercase tracking-wide text-muted">Today in London</p>
-        <h2 className="mt-1 text-4xl font-extrabold tracking-tight md:text-5xl">{text.title}</h2>
+        <p className="font-mono text-sm font-bold uppercase tracking-wide text-muted">Today in London</p>
+        <h2 className="glow mt-1 text-5xl font-bold uppercase md:text-6xl">{text.title}</h2>
         <p className="mt-2 text-lg">{text.line}</p>
         {day && (
           <ul className="mt-3 flex flex-wrap gap-2">
