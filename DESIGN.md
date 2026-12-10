@@ -8,7 +8,7 @@ Parents read this on a phone, often outside, in a hurry, with children to manage
 
 1. **The verdict comes first and is big.** "Outdoor day", "Outdoor, with a backup" or "Indoor day" is the largest text in a block, in tall capitals with a faint glow.
 2. **Levels still look like warnings.** Teal, sulphur yellow, smog orange and glowing red follow the Met Office idea of warning colours, pushed toward the eerie but kept clearly different from each other. Every level also has a word next to it ("Hot", "Hazy", "Indoor day"), so colour is never the only signal.
-3. **The unease lives in the frame.** A near-black page, fog and film grain over everything, a heading that recedes into the distance over a vanishing-point grid, a skewed top bar, and tilted slabs behind each card.
+3. **The unease lives in the frame.** A near-black page, ghosts drifting in the dark behind the cards, fog and film grain over everything, a heading that recedes into the distance over a vanishing-point grid, a skewed top bar, and tilted slabs behind each card.
 
 ### What we borrowed, and from where
 
@@ -103,9 +103,11 @@ These are Tailwind utilities defined in `app/globals.css`:
 
 Plus, over the whole page: a slowly drifting fog and a film-grain layer with an occasional flicker. Neither catches clicks.
 
+**Ghosts** (`components/Ghosts.tsx`): five pale sheet ghosts with hollow eyes and an open mouth, drawn in `ink` with `paper` holes at 16% strength and a soft glow (`ghost-glow`). Each drifts, sways and fades in and out on its own slow loop (`ghost-drift-a`, `-b`, `-c`, 34 to 58 seconds), so they never move together. They sit behind everything, including the cards, so they only show in the dark gaps and can never cover a reading or a piece of advice. They are hidden from screen readers, never catch clicks, and stand still for anyone whose device asks for less motion.
+
 **Rules for the warp:**
 - Never tilt, skew or distort readings, the verdict, advice text, sources or chips. Only headings and backgrounds bend.
-- Anyone whose device asks for less motion gets no fog drift, no flicker and a flat page heading (`prefers-reduced-motion`).
+- Anyone whose device asks for less motion gets no fog drift, no flicker, still ghosts and a flat page heading (`prefers-reduced-motion`).
 - The page must never scroll sideways on a phone because of a slab or grid.
 
 ## Shape and spacing

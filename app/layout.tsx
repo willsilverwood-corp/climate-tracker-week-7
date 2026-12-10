@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono, Oswald, Source_Sans_3 } from "next/font/google";
+import { Ghosts } from "@/components/Ghosts";
 import "./globals.css";
 
 // Fonts from the design system (DESIGN.md): Oswald for headings and big
@@ -16,7 +17,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GB" className={`${oswald.variable} ${sourceSans.variable} ${plexMono.variable}`}>
-      <body className="min-h-screen font-body text-base antialiased">{children}</body>
+      <body className="min-h-screen font-body text-base antialiased">
+        <Ghosts />
+        {children}
+      </body>
     </html>
   );
 }

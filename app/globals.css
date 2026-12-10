@@ -153,6 +153,44 @@ body::after {
   text-shadow: 0 0 22px color-mix(in srgb, currentColor 35%, transparent);
 }
 
+/* Ghosts: pale sheets that drift, sway and fade in and out behind the page.
+   Each drift pattern has its own speed, so they never move in step. */
+@utility ghost-glow {
+  opacity: 0.16;
+  filter: blur(0.5px) drop-shadow(0 0 14px rgb(217 226 207 / 0.5));
+}
+@utility ghost-drift-a {
+  animation: ghost-a 34s ease-in-out infinite;
+}
+@utility ghost-drift-b {
+  animation: ghost-b 47s ease-in-out infinite;
+  animation-delay: -12s;
+}
+@utility ghost-drift-c {
+  animation: ghost-c 58s ease-in-out infinite;
+  animation-delay: -30s;
+}
+@keyframes ghost-a {
+  0%   { transform: translate(0, 0) rotate(-4deg); opacity: 0; }
+  15%  { opacity: 1; }
+  50%  { transform: translate(18vw, -6vh) rotate(5deg); opacity: 0.8; }
+  85%  { opacity: 1; }
+  100% { transform: translate(0, 0) rotate(-4deg); opacity: 0; }
+}
+@keyframes ghost-b {
+  0%   { transform: translate(0, 0) scale(1) rotate(3deg); opacity: 0.9; }
+  30%  { transform: translate(-14vw, 8vh) scale(1.1) rotate(-6deg); opacity: 0.2; }
+  60%  { transform: translate(-6vw, 18vh) scale(0.9) rotate(4deg); opacity: 1; }
+  100% { transform: translate(0, 0) scale(1) rotate(3deg); opacity: 0.9; }
+}
+@keyframes ghost-c {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 0.7; }
+  25%  { transform: translate(-10vw, -10vh) rotate(-8deg); opacity: 0; }
+  50%  { transform: translate(-22vw, 4vh) rotate(6deg); opacity: 1; }
+  75%  { transform: translate(-8vw, 12vh) rotate(-3deg); opacity: 0.4; }
+  100% { transform: translate(0, 0) rotate(0deg); opacity: 0.7; }
+}
+
 /* Anyone whose device asks for less motion gets no drift, no flicker and a
    flatter page. */
 @media (prefers-reduced-motion: reduce) {
@@ -162,5 +200,10 @@ body::after {
   }
   .warp-recede {
     transform: none;
+  }
+  .ghost-drift-a,
+  .ghost-drift-b,
+  .ghost-drift-c {
+    animation: none;
   }
 }
