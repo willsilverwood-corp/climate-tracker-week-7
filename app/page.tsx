@@ -32,22 +32,22 @@ export default async function HomePage() {
       <SiteHeader current="home" />
       <main className="mx-auto max-w-5xl px-4 pb-20">
         <section className="warp-floor pt-10 pb-8 text-center">
-          <p className="font-mono text-sm font-bold uppercase tracking-widest text-accent">{dateLine}</p>
+          <p className="legible font-mono text-sm font-bold uppercase tracking-widest text-accent">{dateLine}</p>
           <h1 className="warp-recede mt-2 text-4xl font-bold uppercase md:text-6xl">Planning a family day out in London</h1>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted">{city.tagline}</p>
+          <p className="legible mx-auto mt-4 max-w-2xl text-lg text-muted">{city.tagline}</p>
         </section>
 
         <VerdictCard day={days[0] ?? null} />
 
         <section className="mt-8" aria-labelledby="now">
-          <h2 id="now" className="border-b-2 border-primary pb-1 text-2xl font-bold">Right now</h2>
+          <h2 id="now" className="legible border-b-2 border-primary pb-1 text-2xl font-bold">Right now</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {panels.map((p) => <ConditionPanel key={p.key} panel={p} />)}
           </div>
         </section>
 
         <section className="mt-10" aria-labelledby="todo">
-          <h2 id="todo" className="border-b-2 border-primary pb-1 text-2xl font-bold">What to do today</h2>
+          <h2 id="todo" className="legible border-b-2 border-primary pb-1 text-2xl font-bold">What to do today</h2>
           <p className="mt-2 mb-4 text-muted">
             {matched.length > 0
               ? `${matched.length} action${matched.length === 1 ? "" : "s"} matched to today's conditions, then tips that always apply.`
@@ -59,7 +59,7 @@ export default async function HomePage() {
         </section>
 
         <section className="mt-10" aria-labelledby="days">
-          <h2 id="days" className="border-b-2 border-primary pb-1 text-2xl font-bold">The next few days</h2>
+          <h2 id="days" className="legible border-b-2 border-primary pb-1 text-2xl font-bold">The next few days</h2>
           <p className="mt-2 mb-4 text-muted">Pick your outdoor days. Air is the day&apos;s highest UK index reading; view is the clearest daytime hour.</p>
           <ForecastStrip days={days} timezone={city.timezone} />
         </section>

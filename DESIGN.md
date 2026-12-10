@@ -8,7 +8,7 @@ Parents read this on a phone, often outside, in a hurry, with children to manage
 
 1. **The verdict comes first and is big.** "Outdoor day", "Outdoor, with a backup" or "Indoor day" is the largest text in a block, in tall capitals with a faint glow.
 2. **Levels still look like warnings.** Teal, sulphur yellow, smog orange and glowing red follow the Met Office idea of warning colours, pushed toward the eerie but kept clearly different from each other. Every level also has a word next to it ("Hot", "Hazy", "Indoor day"), so colour is never the only signal.
-3. **The unease lives in the frame.** A near-black page, ghosts drifting in the dark behind the cards, fog and film grain over everything, a heading that recedes into the distance over a vanishing-point grid, a skewed top bar, and tilted slabs behind each card.
+3. **The unease lives in the frame.** A near-black page, ghosts with burning eyes drifting behind the cards and one that sweeps across the top, fog and film grain over everything, a heading that recedes into the distance over a vanishing-point grid, a skewed top bar, and tilted slabs behind each card.
 
 ### What we borrowed, and from where
 
@@ -29,6 +29,7 @@ Parents read this on a phone, often outside, in a hurry, with children to manage
 | `primary` | #A7B39F | Structure: the rule under section headings, top borders on check cards |
 | `accent` | #B8F03A | Toxic acid green: links, the date line, the active-page marker, "For today" labels, the fog and grid tint |
 | `line` | #2B352E | Borders and dividers (never text) |
+| `haunt` | #FF2A3D | The ghosts' burning eyes only. Decoration, never text, never a level |
 
 **Level colours** (status only, never decoration):
 
@@ -103,11 +104,16 @@ These are Tailwind utilities defined in `app/globals.css`:
 
 Plus, over the whole page: a slowly drifting fog and a film-grain layer with an occasional flicker. Neither catches clicks.
 
-**Ghosts** (`components/Ghosts.tsx`): five pale sheet ghosts with hollow eyes and an open mouth, drawn in `ink` with `paper` holes at 16% strength and a soft glow (`ghost-glow`). Each drifts, sways and fades in and out on its own slow loop (`ghost-drift-a`, `-b`, `-c`, 34 to 58 seconds), so they never move together. They sit behind everything, including the cards, so they only show in the dark gaps and can never cover a reading or a piece of advice. They are hidden from screen readers, never catch clicks, and stand still for anyone whose device asks for less motion.
+**Ghosts** (`components/Ghosts.tsx`):
+- **Seven drifting ghosts:** long sheets with torn, trailing hems, deep slanted black eye sockets with burning red pupils that pulse, and a long stretched scream. Drawn in `ink` at 30% strength with a soft glow (`ghost-glow`). Each drifts, sways and fades on its own slow loop (`ghost-drift-a`, `-b`, `-c`, 34 to 58 seconds). One pattern flickers: the ghost vanishes and snaps back slightly bigger.
+- **The crossing ghost:** a bigger, brighter ghost (`ghost-glow-strong`, 50%) that sweeps right across the top of the page every 30 seconds, bobbing as it goes (`ghost-cross`, `ghost-bob`). It takes about 6 seconds to cross, then it's gone until the next pass.
+- **Where they sit:** behind everything, including the cards, so they can never cover a reading or a piece of advice. Text that sits straight on the dark page (the date line, the page heading, the line under it, section headings) has a dark halo (`legible`) so it stays readable when a ghost passes behind it.
+- **Access:** hidden from screen readers; never catch clicks. For anyone whose device asks for less motion, the ghosts stand still, the eyes stop pulsing and the crossing ghost doesn't appear.
+- **Colour:** the eyes use `haunt` (#FF2A3D), a decoration-only red. It is never used for text or to mean a level.
 
 **Rules for the warp:**
 - Never tilt, skew or distort readings, the verdict, advice text, sources or chips. Only headings and backgrounds bend.
-- Anyone whose device asks for less motion gets no fog drift, no flicker, still ghosts and a flat page heading (`prefers-reduced-motion`).
+- Anyone whose device asks for less motion gets no fog drift, no flicker, still ghosts, no crossing ghost and a flat page heading (`prefers-reduced-motion`).
 - The page must never scroll sideways on a phone because of a slab or grid.
 
 ## Shape and spacing

@@ -12,6 +12,7 @@
   --color-primary: #a7b39f; /* rules and structural lines */
   --color-accent: #b8f03a;  /* toxic acid green: links, "For today", active page */
   --color-line: #2b352e;    /* dividers */
+  --color-haunt: #ff2a3d;   /* ghosts' burning eyes only: decoration, never a level */
 
   /* Levels (Met Office idea of warning colours). Status only, never decoration.
      Each chip uses paper (dark) text. Tints are dark boxes behind panels. */
@@ -91,7 +92,7 @@ body::after {
   display: inline-block;
   transform-origin: 50% 100%;
   transform: perspective(360px) rotateX(30deg);
-  text-shadow: 0 0 18px rgb(184 240 58 / 0.25);
+  text-shadow: 0 0 4px var(--color-paper), 0 0 10px var(--color-paper), 0 0 18px rgb(184 240 58 / 0.25);
 }
 
 /* Vanishing-point floor of grid lines behind the page heading. */
@@ -156,9 +157,23 @@ body::after {
 /* Ghosts: pale sheets that drift, sway and fade in and out behind the page.
    Each drift pattern has its own speed, so they never move in step. */
 @utility ghost-glow {
-  opacity: 0.16;
-  filter: blur(0.5px) drop-shadow(0 0 14px rgb(217 226 207 / 0.5));
+  opacity: 0.3;
+  filter: blur(0.4px) drop-shadow(0 0 16px rgb(217 226 207 / 0.6));
 }
+@utility ghost-glow-strong {
+  opacity: 0.5;
+  filter: blur(0.3px) drop-shadow(0 0 24px rgb(217 226 207 / 0.7)) drop-shadow(-40px 0 30px rgb(217 226 207 / 0.25));
+}
+/* Burning eyes that pulse. */
+@utility ghost-eye {
+  filter: drop-shadow(0 0 4px var(--color-haunt));
+  animation: eye-pulse 3.2s ease-in-out infinite;
+}
+@keyframes eye-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.35; }
+}
+
 @utility ghost-drift-a {
   animation: ghost-a 34s ease-in-out infinite;
 }
@@ -186,9 +201,41 @@ body::after {
 @keyframes ghost-c {
   0%   { transform: translate(0, 0) rotate(0deg); opacity: 0.7; }
   25%  { transform: translate(-10vw, -10vh) rotate(-8deg); opacity: 0; }
-  50%  { transform: translate(-22vw, 4vh) rotate(6deg); opacity: 1; }
+  48%  { transform: translate(-21vw, 3vh) rotate(5deg) scale(1); opacity: 1; }
+  49%  { opacity: 0; }
+  50%  { transform: translate(-22vw, 4vh) rotate(6deg) scale(1.25); opacity: 1; }
+  51%  { opacity: 0.2; }
+  52%  { opacity: 1; }
   75%  { transform: translate(-8vw, 12vh) rotate(-3deg); opacity: 0.4; }
   100% { transform: translate(0, 0) rotate(0deg); opacity: 0.7; }
+}
+
+/* A dark halo around text that ghosts can pass behind, so it stays readable. */
+@utility legible {
+  text-shadow: 0 0 4px var(--color-paper), 0 0 10px var(--color-paper), 0 0 18px var(--color-paper);
+}
+
+/* The crossing ghost: every 30 seconds it sweeps from off the left edge,
+   right across the top of the page and off the right edge, bobbing as it goes.
+   Then it's gone until the next pass. */
+@utility ghost-cross {
+  transform: translateX(-120%);
+  animation: ghost-cross 30s linear infinite;
+  animation-delay: 4s;
+}
+@utility ghost-bob {
+  animation: ghost-bob 2.4s ease-in-out infinite;
+}
+@keyframes ghost-cross {
+  0%   { transform: translateX(-120%) translateY(0) rotate(8deg); opacity: 0; }
+  2%   { opacity: 1; }
+  11%  { transform: translateX(45vw) translateY(6vh) rotate(-4deg); }
+  22%  { transform: translateX(110vw) translateY(-2vh) rotate(10deg); opacity: 1; }
+  23%, 100% { transform: translateX(110vw); opacity: 0; }
+}
+@keyframes ghost-bob {
+  0%, 100% { transform: translateY(0) scaleY(1); }
+  50%      { transform: translateY(-14px) scaleY(1.05); }
 }
 
 /* Anyone whose device asks for less motion gets no drift, no flicker and a
@@ -203,7 +250,12 @@ body::after {
   }
   .ghost-drift-a,
   .ghost-drift-b,
-  .ghost-drift-c {
+  .ghost-drift-c,
+  .ghost-bob,
+  .ghost-eye {
     animation: none;
+  }
+  .ghost-cross {
+    display: none;
   }
 }

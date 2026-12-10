@@ -31,7 +31,7 @@ The design system is in `DESIGN.md` (colours named by job, usage notes, contrast
 
 Look and feel: scary and dystopian (changed from the earlier BBC look on 2026-12-10, at the owner's request). London at night under smog, seen from a slightly wrong angle:
 - Near-black page, pale grey-green text, one toxic acid-green accent, fog and film grain over everything.
-- Pale ghosts drifting behind the cards (`components/Ghosts.tsx`), never over content.
+- Ghosts with burning red eyes drifting behind the cards, and one that sweeps across the top every 30 seconds (`components/Ghosts.tsx`). Always behind content; text on the open page gets the `legible` halo.
 - Warped perspective on the frame only: a receding page heading over a vanishing-point grid, a skewed top bar, tilted slabs behind cards.
 - The frame bends, the content doesn't: readings, the verdict, advice, sources and chips always stay flat and easy to read. Families still need to read "Indoor day" at a glance.
 - Respect `prefers-reduced-motion`: no drift, no flicker, flat heading.

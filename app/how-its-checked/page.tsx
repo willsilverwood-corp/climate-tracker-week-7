@@ -42,7 +42,7 @@ export default function HowItsChecked() {
       <main className="mx-auto max-w-5xl px-4 pb-20 text-base">
         <section className="warp-floor pt-10 pb-8 text-center">
           <h1 className="warp-recede text-4xl font-bold uppercase md:text-6xl">How it&apos;s checked</h1>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted">
+          <p className="legible mx-auto mt-4 max-w-2xl text-lg text-muted">
             Where the live readings come from, how the outdoor or indoor call is made, and how every family action was checked before it went on the site.
           </p>
         </section>
