@@ -84,6 +84,71 @@ Both are free on Google Fonts. The BBC's own typeface is proprietary and is not 
 - Spacing steps: `space-1` 4px, `space-2` 8px, `space-4` 16px, `space-6` 24px. Cards and panels use `space-4` padding; the verdict uses `space-6`.
 - A level is shown as a thick coloured bar along the top of a panel or tile, never a coloured left border.
 
+## Components
+
+Each part of the site, what it's for, and how it uses the tokens above. Level colours always come with a word; never show a colour alone.
+
+### Top bar
+- **For:** knowing which site you're on and moving between the two pages.
+- **Looks like:** a full-width `primary` (black) bar. The site name on the left in Inter 800, 18px, `paper`. Two links on the right, "Today" and "How it's checked", in Source Sans 3 700, 16px, `paper`.
+- **Active page:** a 4px `accent` underline under the current link; other links show a `paper` underline on hover.
+- **Don't:** add a logo, more links or any other colour. No BBC name or branding.
+
+### Page heading
+- **For:** setting the scene before the verdict.
+- **Looks like:** the date in `accent`, 14px bold; the `page-title` style ("Planning a family day out in London"); one `body-large` line in `muted` underneath.
+
+### Verdict card
+- **For:** answering the visitor's main question in one glance: outdoor day, outdoor with a backup, or indoor day.
+- **Looks like:** a square block filled with the level's `-tint`, with an 8px bar of the full level colour along the top. A `label` ("TODAY IN LONDON"), the `verdict` style title (Inter 800, 48px), one `body-large` line saying what it means, then a row of reason chips (`paper` background, ink text, 16px).
+- **Level mapping:** Outdoor day = `level-good`; Outdoor, with a backup = `level-moderate`; Indoor day = `level-high`; no verdict = `level-unknown`.
+- **Don't:** put anything above it except the page heading. Never shrink the title below 36px on phones.
+
+### Section heading
+- **For:** splitting the page into "Right now", "What to do today" and "The next few days".
+- **Looks like:** the `section` style (Inter 700, 24px) with a 2px `primary` rule underneath, `space-6` above.
+
+### Condition panel (heat, air, rain and flood, view check)
+- **For:** showing the reading behind the verdict.
+- **Looks like:** a square block in the level's `-tint` with a 6px bar of the full level colour on top. Inside, with `space-4` padding: a `label` name ("HEAT"), the reading in the `reading` style (Inter 700, 40px) with its unit in 14px `muted`, a level chip, one sentence of detail at 16px, then notes in `muted` at 16px and the reading time at 14px.
+- **Chip text:** `paper` on good, extreme and unknown; `ink` on moderate and high.
+- **Grid:** four across on wide screens, two on tablets, one on phones.
+- **Must say:** heat and view panels note that their levels are the site's own; the air panel notes it's estimated using the UK index bands.
+
+### Forecast strip
+- **For:** choosing which of the next few days to spend outdoors (BBC Weather-style).
+- **Looks like:** a row of five square tiles separated by 1px `line` gaps, each with a 6px level bar on top. In each tile: the day (Inter 700), a weather icon, the weather in words (`muted`), high and low temperatures (high in Inter 700, low in `muted`), then rain chance, air index and view, each at 16px, and a verdict chip at the bottom.
+- **Grid:** five across on wide screens, three on tablets, two on phones.
+- **Don't:** colour the whole tile; only the bar and the chip carry the level.
+
+### Action card ("What to do today")
+- **For:** telling a family what to do about today's conditions, from an official source (Visit London-style).
+- **Looks like:** a square `surface` block with a 4px top border: `accent` when the action matches today's conditions, `line` when it's an "always applies" tip. Inside: the category as a `label`, plus a small `accent` "For today" chip when matched; the title in the `card-title` style; the summary and a bulleted list of specifics at 16px; condition tags (14px, `paper` background, `line` border, 2px corners); then the source link in `accent` at 16px and "Last checked" in `muted` at 14px.
+- **Order:** matched actions first, then the "always applies" tips; up to eight on the page.
+- **Don't:** show an action without its source and its "last checked" date.
+
+### Levels table ("How it's checked")
+- **For:** explaining what each colour means, Met Office-style.
+- **Looks like:** a table with a 2px `primary` rule under the header. Each row has its level's `-tint` background and starts with a level chip ("Green", "Yellow", "Amber", "Red"), then what it means for heat, air and view, and for your day. On phones the table scrolls sideways inside its own box; the page itself never scrolls sideways.
+- **Must say:** in bold above the table, that apart from the UK air index bands these levels are the site's own, with links to the official UKHSA and Met Office warnings.
+
+### Summary boxes and the three checks
+- **Summary boxes:** three `surface` blocks with a 4px `accent` top border, each with a big number in Inter 700, 36px, and one line under it.
+- **Check cards:** three `surface` blocks with a 4px `primary` top border, each with a `label` ("CHECK 1"), a `card-title`, and one paragraph.
+
+### Flagged entry
+- **For:** showing what failed a check, for the record. Never advice.
+- **Looks like:** a `surface` block with a 4px `level-unknown` top border: the category `label`, the title, "Why it failed:" in bold with the reason, then the date checked and the source tried in `muted`.
+- **Don't:** use the "For today" chip or any level colour other than grey.
+
+### Unavailable state
+- **For:** a feed that's down.
+- **Looks like:** the panel switches to `level-unknown` with the chip "Unavailable", a dash in place of the reading, and one sentence saying what's missing. If the weather feed is down, the verdict card shows "No verdict right now" and the forecast strip is replaced by one `surface` line saying the forecast is unavailable.
+- **Don't:** hide the panel, show an old number, or let the rest of the page break.
+
+### Links
+- `accent`, underlined with a small offset. External sources open in a new tab.
+
 ## Words
 
 Plain, short and practical, written for a parent: "Indoor day", "Hazy: poor for views", "Have an indoor plan ready". The site's own levels always say they're the site's own, not an official alert.
